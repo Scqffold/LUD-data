@@ -78,6 +78,7 @@ Some mobs come in several looks. Set the look with `variant`:
 | `minecraft:mooshroom` | `red`, `brown` |
 | `minecraft:parrot` | `red_blue`, `blue`, `green`, `yellow_blue`, `gray` |
 | `minecraft:rabbit` | `brown`, `white`, `black`, `white_splotched`, `gold`, `salt`, `evil` |
+| `minecraft:copper_golem` | `unaffected`, `exposed`, `weathered`, `oxidized` (needs a mod build with copper golem support; older builds show plain copper) |
 
 A mob that isn't in the table has only one look, so leave `variant` out.
 
