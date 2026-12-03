@@ -21,7 +21,8 @@
 		{
 			"name": "SEFU__",
 			"uuid": "7e9a4958-dd88-44d1-a606-9cdc4c7ab8ce",
-			"entity": "minecraft:llama_spit"
+			"entity": "minecraft:painting",
+	        "variant": "minecraft:dennis"
 		},
 		{
 			"name": "OWOLIAM",
