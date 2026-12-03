@@ -6,7 +6,7 @@
 			"entity": "minecraft:cat",
 			"variant": "minecraft:tabby",
 			"baby": true,
-            "scale": 3.0
+            "scale": 2.0
 		},
 		{
 			"name": "LILYUNLISTED",
