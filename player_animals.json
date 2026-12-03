@@ -3,14 +3,15 @@
 		{
 			"name": "SCQFFOLD",
 			"uuid": "b9c8e2ce-28c8-48d6-b42c-b0435d3192d3",
-			"entity": "minecraft:ravager",
-            "scale": 1.0
+			"entity": "minecraft:pufferfish",
+            "scale": 3.0
 		},
 		{
 			"name": "LILYUNLISTED",
 			"uuid": "a17cc6c1-5958-437f-acbc-298ea539757f",
 			"entity": "minecraft:wolf",
-			"variant": "minecraft:rusty"
+			"variant": "minecraft:rusty",
+			"scale": 0.5
 		},
 		{
 			"name": "TRIPLET3153",
@@ -22,7 +23,8 @@
 			"name": "SEFU__",
 			"uuid": "7e9a4958-dd88-44d1-a606-9cdc4c7ab8ce",
 			"skin": "femboy",
-			"slim": true
+			"slim": true,
+			"scale": 1.6
 		},
 		{
 			"name": "OWOLIAM",
