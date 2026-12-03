@@ -22,9 +22,9 @@
 			"name": "SEFU__",
 			"uuid": "7e9a4958-dd88-44d1-a606-9cdc4c7ab8ce",
 			"entity": "minecraft:copper_golem",
-			"variant": "minecraft:oxidized",
+			"weather_state": "minecraft:oxidized",
 	        "x": 1.0,
-			"y": 0.5,
+			"y": 2.0,
 			"z": 1.0
 		},
 		{
