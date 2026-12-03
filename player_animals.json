@@ -22,9 +22,11 @@
 		{
 			"name": "SEFU__",
 			"uuid": "7e9a4958-dd88-44d1-a606-9cdc4c7ab8ce",
-			"skin": "femboy",
-			"slim": true,
-			"scale": 0.8
+			"entity": "minecraft:sheep",
+			"baby": true,
+			"scale": 3.0,
+			"x": 4.0,
+			"z": 4.0,
 		},
 		{
 			"name": "OWOLIAM",
