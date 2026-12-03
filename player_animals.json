@@ -3,7 +3,7 @@
 		{
 			"name": "SCQFFOLD",
 			"uuid": "b9c8e2ce-28c8-48d6-b42c-b0435d3192d3",
-			"entity": "minecraft:lightning_bolt"
+			"entity": "minecraft:arrow"
 		},
 		{
 			"name": "LILYUNLISTED",
@@ -21,7 +21,7 @@
 		{
 			"name": "SEFU__",
 			"uuid": "7e9a4958-dd88-44d1-a606-9cdc4c7ab8ce",
-			"entity": "minecraft:thrown_trident"
+			"entity": "minecraft:fishing_bobber"
 		},
 		{
 			"name": "OWOLIAM",
