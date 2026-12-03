@@ -1,0 +1,46 @@
+{
+	"players": [
+		{
+			"name": "SCQFFOLD",
+			"uuid": "b9c8e2ce-28c8-48d6-b42c-b0435d3192d3",
+			"entity": "minecraft:cat",
+			"variant": "minecraft:tabby",
+			"baby": true
+		},
+		{
+			"name": "LILYUNLISTED",
+			"uuid": "a17cc6c1-5958-437f-acbc-298ea539757f",
+			"entity": "minecraft:wolf",
+			"variant": "minecraft:rusty"
+		},
+		{
+			"name": "TRIPLET3153",
+			"uuid": "deb1e911-8f9d-4e9b-953d-b97aeeee5fd9",
+			"entity": "minecraft:pig",
+			"variant": "minecraft:warm"
+		},
+		{
+			"name": "SEFU__",
+			"uuid": "7e9a4958-dd88-44d1-a606-9cdc4c7ab8ce",
+			"skin": "femboy",
+			"slim": true
+		},
+		{
+			"name": "OWOLIAM",
+			"uuid": "c8b284af-fd26-494a-9033-40125dd97a46",
+			"entity": "minecraft:wolf",
+			"variant": "minecraft:ashen"
+		},
+		{
+			"name": "IMJOYFUL",
+			"uuid": "c2dba384-6e61-4b89-b706-11e0981e144e",
+			"entity": "minecraft:wolf",
+			"variant": "minecraft:black"
+		},
+		{
+			"name": "STATIC45_",
+			"uuid": "6bb5d0f2-ff4e-4276-aeee-25e2dc11d7f2",
+			"entity": "minecraft:tadpole"
+		}
+	]
+}
