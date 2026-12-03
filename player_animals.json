@@ -22,10 +22,10 @@
 			"name": "SEFU__",
 			"uuid": "7e9a4958-dd88-44d1-a606-9cdc4c7ab8ce",
 			"entity": "minecraft:copper_golem",
-			"variant": "minecraft:Oxidized",
-	        "x": 0.5,
-			"y": 0.1,
-			"z": 0.5
+			"variant": "minecraft:oxidized",
+	        "x": 1.0,
+			"y": 0.5,
+			"z": 1.0
 		},
 		{
 			"name": "OWOLIAM",
