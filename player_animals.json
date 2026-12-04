@@ -42,6 +42,27 @@
 			"name": "STATIC45_",
 			"uuid": "6bb5d0f2-ff4e-4276-aeee-25e2dc11d7f2",
 			"entity": "minecraft:tadpole"
+		},
+		{
+		    "name": "THYXES",
+		    "uuid": "e10b9814-321f-4d7f-890d-2577a85914cd",
+		    "entity": "minecraft:wither",
+		    "baby": true,
+		    "scale": 0.67
+		},
+		{
+		    "name": "JOYLERZ",
+		    "uuid": "032aec34-cfb4-4560-8668-e9750104527d",
+		    "entity": "minecraft:block_display",
+		    "baby": true,
+		    "block": "minecraft:barrier"
+		},
+        {
+		    "name": "LFMEOW",
+		    "uuid": "58565fb9-00cf-48c8-9e8f-c8b993fc362e",
+		    "entity": "minecraft:block_display",
+		    "baby": true,
+		    "block": "minecraft:barrier"
 		}
 	]
 }
