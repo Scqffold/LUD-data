@@ -98,7 +98,7 @@ A mob that isn't in the table has only one look, so leave `variant` out.
 | `block` | `"minecraft:oak_stairs[facing=east]"` | Only for `minecraft:block_display`: the block to show, written as in commands. Grass block if left out. |
 | `float` | `0.5` | Floats the model this many blocks above the ground (negative sinks it). Only the looks move: the shadow and hitbox stay where the player is. |
 | `rotation` | `[0, 90, 0]` | Turns the model, in degrees: `[x, y, z]`. `x` tips it forward, `y` turns it, `z` rolls it sideways. Relative to the way the player faces, so it still turns with them. |
-| `spin` | `[0, 90, 0]` | Keeps turning the model, in degrees per second about `[x, y, z]`, on top of `rotation`. `[0, 90, 0]` spins it once every 4 seconds; negative spins the other way. Timed by the world clock, so everyone sees it at the same angle. |
+| `spin` | `[0, 90, 0]` | Keeps turning the model, in degrees per second about `[x, y, z]`, on top of `rotation`. It spins about the upright model's axes, not the rotated model's: a model tipped on its side with `rotation` still spins about the vertical with `y`. `[0, 90, 0]` spins it once every 4 seconds; negative spins the other way. Timed by the world clock, so everyone sees it at the same angle. |
 
 #### Scaling
 
