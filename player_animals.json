@@ -17,7 +17,19 @@
 			"name": "TRIPLET3153",
 			"uuid": "deb1e911-8f9d-4e9b-953d-b97aeeee5fd9",
 			"entity": "minecraft:pig",
-			"variant": "minecraft:warm"
+			"freeze": true,
+			"rotation": [
+				0,
+				90,
+				0
+			],
+			"variant": "minecraft:warm",
+			"spin": [
+				160,
+				0,
+				0
+			],
+			"float": 1
 		},
 		{
 			"name": "SEFU__",
