@@ -89,6 +89,7 @@ A mob that isn't in the table has only one look, so leave `variant` out.
 |---|---|---|
 | `baby` | `true` | Uses the baby model. Only for mobs that have one. |
 | `armor` | `true` | Wears the player's armour, on mobs that can show it (armour stands, zombies, skeletons, piglins and the like). Players with a `skin` keep their armour instead of having it hidden. Slots set in `equipment` win. Off by default. |
+| `freeze` | `true` | Stops the model's animations: no walking, head turning, arm swings or idle movement (tail wags, breathing). It still turns with the player, and `rotation` and `spin` still work. Off by default. |
 | `scale` | `1.5` | Resizes the whole model. |
 | `x` / `y` / `z` | `"y": 0.5` | Stretches or squashes one axis: `x` is width, `y` is height, `z` is length. |
 | `equipment` | see below | Items the mob holds or wears. |
