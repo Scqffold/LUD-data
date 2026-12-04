@@ -10,11 +10,11 @@ skins/                custom player skins (PNG)
 
 ## How changes reach players
 
-- The mod downloads the data when the game starts and when someone presses **F3+T**.
+- The mod downloads the data when the game starts, when someone presses **F3+T**, and with the
+  **`/ludpull`** command, which also says in chat whether it worked.
 - While the game is running, it checks for changes every **10 minutes** but doesn't apply them:
   players get a chat message with a sound, and the change shows up when they press **F3+T**.
-- GitHub can take up to **~5 minutes** to serve a new version of a file, so a change might not
-  show up straight away.
+- Downloads come from the repo's latest commit, so a push shows up straight away.
 - If the JSON is broken, the mod ignores it and everyone keeps the last working version. Your
   mistake won't break anyone's game, but your change won't show up either.
   [Check your edit](#testing-a-change) after pushing.
@@ -224,7 +224,7 @@ A pink sheep:
 
 1. **Check the JSON is valid** before pushing: paste it into [jsonlint.com](https://jsonlint.com).
    Missing or extra commas are the most common mistake.
-2. Push, wait a minute or two, then press **F3+T** in-game.
+2. Push, then type **`/ludpull`** (or press **F3+T**) in-game.
 3. If it still doesn't look right, open `.minecraft/logs/latest.log` and search for
    `lilyunlisted-doggy`. The mod logs every problem it finds:
 
