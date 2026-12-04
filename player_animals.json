@@ -39,6 +39,15 @@
 			"scale": 3.5
 		},
 		{
+			"name": "Fish411",
+			"uuid": "45aba170-cd22-414b-81ff-4ec2896f89c1",
+			"entity": "minecraft:axolotl",
+			"scale": 3,
+			"baby": true,
+			"z": 0.1,
+			"y": 2
+		},
+		{
 			"name": "OWOLIAM",
 			"uuid": "c8b284af-fd26-494a-9033-40125dd97a46",
 			"entity": "minecraft:wolf",
