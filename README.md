@@ -92,6 +92,7 @@ A mob that isn't in the table has only one look, so leave `variant` out.
 | `equipment` | see below | Items the mob holds or wears. |
 | `components` | see below | Other mob options, like collars and colours. |
 | `slim` | `true` | Skins only: uses the thin-armed (Alex) model. |
+| `block` | `"minecraft:oak_stairs[facing=east]"` | Only for `minecraft:block_display`: the block to show, written as in commands. Grass block if left out. |
 
 #### Scaling
 
@@ -111,6 +112,11 @@ stays the normal size.
 
 Slots are `mainhand`, `offhand`, `head`, `chest`, `legs`, `feet` and `body` (`body` is for
 armour on wolves, horses and similar mobs). Item IDs are on each item's wiki page.
+
+Every mob shows whatever the player is holding. Mobs with arms hold it in their hand, wolves and
+baby chickens carry the main-hand item in their mouth, and other mobs show it floating above their
+head. Item frames show it too. Setting `mainhand` or `offhand` here fixes that slot to the item you
+choose instead. Other non-mob entities, like arrows and minecarts, can't hold items.
 
 ```json
 "equipment": {
