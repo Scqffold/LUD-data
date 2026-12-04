@@ -50,12 +50,13 @@ so it can be anything. It doesn't have to stay up to date if they change their u
 
 ### Step 2: Choose a mob *or* a skin
 
-Each entry has **exactly one** of these:
+Each entry has **at most one** of these:
 
 | Field | Result |
 |---|---|
 | `"entity": "minecraft:fox"` | The player is drawn as that mob. |
 | `"skin": "coolname"` | The player stays a player but with a different skin. See [Custom skins](#custom-skins). |
+| neither | The player keeps their own look, for entries that only resize, turn, spin or freeze them. |
 
 To find a mob's ID, look it up on the [Minecraft Wiki](https://minecraft.wiki): the
 **Data values** section of each mob's page shows its ID. You can also type `/summon minecraft:`
@@ -89,7 +90,7 @@ A mob that isn't in the table has only one look, so leave `variant` out.
 |---|---|---|
 | `baby` | `true` | Uses the baby model. Only for mobs that have one. |
 | `armor` | `true` | Wears the player's armour, on mobs that can show it (armour stands, zombies, skeletons, piglins and the like). Players with a `skin` keep their armour instead of having it hidden. Slots set in `equipment` win. Off by default. |
-| `freeze` | `true` | Stops the model's animations: no walking, head turning, arm swings or idle movement (tail wags, breathing). It still turns with the player, and `rotation` and `spin` still work. Off by default. |
+| `freeze` | `true` | Stops the model's animations: no walking, head turning, arm swings or idle movement (tail wags, breathing). It still turns with the player, and `rotation` and `spin` still work. Off by default. A number instead of `true` holds that animation frame, in ticks (20 a second), e.g. `"freeze": 40`; `true` holds whatever pose it was in. Floating held items keep moving. |
 | `scale` | `1.5` | Resizes the whole model. |
 | `x` / `y` / `z` | `"y": 0.5` | Stretches or squashes one axis: `x` is width, `y` is height, `z` is length. |
 | `equipment` | see below | Items the mob holds or wears. |
@@ -230,7 +231,7 @@ A pink sheep:
 | Log message | Meaning |
 |---|---|
 | `Could not read player animal config` | The JSON is broken, or an entry is missing a field or has a bad value. Nothing in this version was applied. |
-| `needs exactly one of "entity" or "skin"` | The entry has both, or neither. |
+| `can't have both "entity" and "skin"` | The entry has both. Keep one. |
 | `Unknown entity '…'` | The mob ID is wrong. |
 | `Unknown component '…'` | The component ID is wrong. |
 | `Invalid value … for component '…'` | The variant or component value is wrong. The message says why. |
