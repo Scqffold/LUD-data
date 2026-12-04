@@ -116,9 +116,9 @@ stays the normal size.
 Slots are `mainhand`, `offhand`, `head`, `chest`, `legs`, `feet` and `body` (`body` is for
 armour on wolves, horses and similar mobs). Item IDs are on each item's wiki page.
 
-Every mob shows whatever the player is holding. Mobs with arms hold it in their hand, wolves and
-baby chickens carry the main-hand item in their mouth, and other mobs show it floating above their
-head. Item frames show it too. Setting `mainhand` or `offhand` here fixes that slot to the item you
+Every mob shows whatever the player is holding. Mobs with arms hold it in their hand, wolves carry
+the main-hand item in their mouth, and other mobs show it floating above their head (it stays
+above the head's upright place, even when the model is turned with `rotation`). Item frames show it too. Setting `mainhand` or `offhand` here fixes that slot to the item you
 choose instead. Other non-mob entities, like arrows and minecarts, can't hold items.
 
 ```json
