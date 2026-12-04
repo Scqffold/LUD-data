@@ -95,6 +95,7 @@ A mob that isn't in the table has only one look, so leave `variant` out.
 | `slim` | `true` | Skins only: uses the thin-armed (Alex) model. |
 | `block` | `"minecraft:oak_stairs[facing=east]"` | Only for `minecraft:block_display`: the block to show, written as in commands. Grass block if left out. |
 | `float` | `0.5` | Floats the model this many blocks above the ground (negative sinks it). Only the looks move: the shadow and hitbox stay where the player is. |
+| `rotation` | `[0, 90, 0]` | Turns the model, in degrees: `[x, y, z]`. `x` tips it forward, `y` turns it, `z` rolls it sideways. Relative to the way the player faces, so it still turns with them. |
 
 #### Scaling
 
