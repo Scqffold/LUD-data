@@ -10,8 +10,9 @@ skins/                custom player skins (PNG)
 
 ## How changes reach players
 
-- The mod downloads the data when the game starts, when someone presses **F3+T**, and every
-  **10 minutes** while the game is running.
+- The mod downloads the data when the game starts and when someone presses **F3+T**.
+- While the game is running, it checks for changes every **10 minutes** but doesn't apply them:
+  players get a chat message with a sound, and the change shows up when they press **F3+T**.
 - GitHub can take up to **~5 minutes** to serve a new version of a file, so a change might not
   show up straight away.
 - If the JSON is broken, the mod ignores it and everyone keeps the last working version. Your
