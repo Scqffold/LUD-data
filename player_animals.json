@@ -3,7 +3,15 @@
 		{
 			"name": "SCQFFOLD",
 			"uuid": "b9c8e2ce-28c8-48d6-b42c-b0435d3192d3",
-			"skin": "french"
+			"entity": "minecraft:cat",
+			"variant": "tabby",
+			"scale": 3.0,
+			"baby": true,
+			"spin": [
+				0,
+				180,
+				0
+			]
 		},
 		{
 			"name": "LILYUNLISTED",
