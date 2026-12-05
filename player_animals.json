@@ -43,7 +43,12 @@
 			"uuid": "7e9a4958-dd88-44d1-a606-9cdc4c7ab8ce",
 			"entity": "minecraft:chicken",
 			"baby": true,
-			"scale": 3.5
+			"scale": 2,
+			"spin": [ 
+				180,
+				0,
+				0
+		]
 		},
 		{
 			"name": "Fish411",
